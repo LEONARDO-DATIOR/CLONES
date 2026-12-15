@@ -1,5 +1,5 @@
 function Home() {
-    return <h1>EU TE AMO! Zenith!</h1>;
+    return <h1>Estou realizando a fundação ainda!</h1>;
 }
 
 function teste() {
