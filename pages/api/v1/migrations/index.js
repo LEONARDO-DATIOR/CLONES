@@ -38,10 +38,10 @@ async function migrations(request, response) {
             });
 
             if (migrations.length > 0) {
-                response.status(201).json(migrations);
+                return response.status(201).json(migrations);
             }
 
-            response.status(200).json(migrations);
+            return response.status(200).json(migrations);
         }
     } catch (error) {
         response.status(500).json({ error: error.message });
