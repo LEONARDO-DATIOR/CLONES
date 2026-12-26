@@ -29,7 +29,9 @@ async function getNewClient() {
     return client;
 }
 
-export default {
+const database = {
     query: query,
     getNewClient: getNewClient,
 };
+
+export default database;
