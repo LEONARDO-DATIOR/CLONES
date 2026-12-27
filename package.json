@@ -19,10 +19,11 @@
         "migration:up": "node-pg-migrate -m infra/migrations --envPath .env.development up",
         "wait-for-postgres": "node infra/scripts/wait-for-postgres.js",
         "prepare": "husky",
-        "commit": "cz"
+        "commit": "cz",
+        "test:precommit": "echo \"Erro: EU DEVERIA FALHAR LOLOLOLOLOL \" && exit 1"
     },
     "pre-commit": [
-        "test",
+        "test:precommit",
         "lint:secretlint:check"
     ],
     "author": "",

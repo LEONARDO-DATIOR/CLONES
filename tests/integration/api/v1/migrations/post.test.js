@@ -20,7 +20,7 @@ test("POST para /api/v1/migrations deve retornar 200", async () => {
         method: "POST",
     });
     expect(response2.status).toBe(200);
-    console.log("npg_5CpBrFJ32dsR");
+    console.log("npg_5CpBrFJ32dsR"); /* senha ivalida para test */
 
     const response2Body = await response2.json();
 
