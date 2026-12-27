@@ -19,13 +19,8 @@
         "migration:up": "node-pg-migrate -m infra/migrations --envPath .env.development up",
         "wait-for-postgres": "node infra/scripts/wait-for-postgres.js",
         "prepare": "husky",
-        "commit": "cz",
-        "test:precommit": "echo \"Erro: EU DEVERIA FALHAR LOLOLOLOLOL \" && exit 1"
+        "commit": "cz"
     },
-    "pre-commit": [
-        "test:precommit",
-        "lint:secretlint:check"
-    ],
     "author": "",
     "license": "MIT",
     "dependencies": {
@@ -50,7 +45,6 @@
         "eslint-plugin-jest": "^28.6.0",
         "husky": "^9.1.4",
         "jest": "^29.6.2",
-        "pre-commit": "^2.0.0",
         "prettier": "^3.7.4",
         "secretlint": "^14.1.0"
     },
