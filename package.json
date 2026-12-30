@@ -8,7 +8,7 @@
         "dev:normal": "next dev",
         "test": "npm run services:up && concurrently -n next,jest --hide next -k -s command-jest \"next dev\" \"jest --runInBand --verbose\"",
         "posttest": "npm run services:down",
-        "test:watch": "npm run services:up && concurrently -n next,jest --hide next -k -s command-jest \"npm run dev\" \"jest --runInBand --watchAll\"",
+        "test:watch": "npm run services:up && concurrently -n next,jest --hide next -k -s command-jest \"npm run dev\" \"jest --runInBand --watchAll --verbose\"",
         "services:up": "docker compose -f infra/compose.yaml up -d",
         "services:down": "docker compose -f infra/compose.yaml down",
         "services:wait:db": "node infra/scripts/wait-for-postgres.js",
